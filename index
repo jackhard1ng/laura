@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Para Laura</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+/* Plan: one warm world built on "ojos color café". Guava pink page, espresso ink, coffee brown, panela yellow. One narrow column, one game card at a time, phone first. */
+:root{color-scheme:light;--guava:#ffd9d2;--guava-deep:#ff6f7d;--espresso:#2e1a12;--cafe:#8a5a2b;--leche:#fff7f0;--panela:#ffc94a;
+--display:"Baloo 2","Trebuchet MS",system-ui,sans-serif;--body:"Nunito","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{background:var(--guava)}
+body{margin:0;background:var(--guava);color:var(--espresso);font:500 18px/1.5 var(--body);-webkit-text-size-adjust:100%}
+main{max-width:520px;margin:0 auto;padding:28px 20px 56px;display:flex;flex-direction:column;gap:24px}
+h1,h2{font-family:var(--display);line-height:1.05;margin:0;text-wrap:balance}
+p{margin:0}
+button{font:800 17px/1.2 var(--body);color:var(--espresso);cursor:pointer;border:2.5px solid var(--espresso);border-radius:16px;background:var(--leche);padding:14px 16px;box-shadow:0 4px 0 var(--espresso);transition:transform .12s,box-shadow .12s;-webkit-tap-highlight-color:transparent}
+button:active{transform:translateY(3px);box-shadow:0 1px 0 var(--espresso)}
+button:focus-visible,input:focus-visible{outline:3px solid var(--guava-deep);outline-offset:3px}
+.card{background:var(--leche);border:2.5px solid var(--espresso);border-radius:24px;padding:22px 20px;box-shadow:0 6px 0 var(--espresso);display:flex;flex-direction:column;gap:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<style>
+.hello{display:flex;flex-direction:column;gap:10px}
+.hello h1{font-size:clamp(54px,17vw,84px);font-weight:800}
+.hello h1 span{color:var(--guava-deep)}
+.hello p{max-width:32ch;font-weight:700}
+.steps{display:flex;gap:8px;align-items:center;font-weight:800;font-size:14px;text-transform:uppercase;letter-spacing:.06em}
+.steps i{width:16px;height:16px;border-radius:50%;border:2.5px solid var(--espresso)}
+.steps i.on{background:var(--guava-deep)}
+.steps span{margin-left:6px}
+</style>
+<header class="hello">
+  <h1>Hola, <span>Laura.</span></h1>
+  <p>Te armé una rutina corta: un poco de gym, un poco de inglés y una pregunta importante al final.</p>
+</header>
+<div class="steps" id="steps" aria-live="polite"><i class="on"></i><i></i><i></i><i></i><i></i><span id="stepname">1 de 5 · Gym</span></div>
+
+<style>
+.card h2{font-size:clamp(26px,7.4vw,32px);font-weight:800}
+.say{min-height:27px;font-weight:800}
+.go{align-self:flex-start;background:var(--guava-deep);color:#fff}
+.big{font-size:20px;padding:18px 20px;background:var(--panela);touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.stage{display:flex;justify-content:center}
+.stage svg{width:min(250px,70vw);height:auto;display:block}
+.reps{font:800 22px/1 var(--display);font-variant-numeric:tabular-nums;text-align:center}
+#upper{transition:transform .15s ease-out}
+.sq.down #upper{transform:translateY(28px)}
+.sq .dn,.sq.down .up{opacity:0}
+.sq.down .dn{opacity:1}
+</style>
+<section class="card" data-name="Gym" id="s1">
+  <h2>Calentamiento: ponlo a hacer 10 sentadillas</h2>
+  <p>Tú ya sabes cómo se hace. Él no.</p>
+  <div class="stage"><svg class="sq" id="sq" viewBox="0 0 200 215" aria-hidden="true">
+    <line x1="30" y1="207" x2="170" y2="207" stroke="#2e1a12" stroke-width="3" stroke-linecap="round"/>
+    <g fill="none" stroke="#2e1a12" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+      <path class="up" d="M88 142 L80 200 M112 142 L120 200"/>
+      <path class="dn" d="M88 170 L56 174 L80 200 M112 170 L144 174 L120 200"/>
+    </g>
+    <g id="upper">
+      <path d="M124 136 q34 6 28 -26" fill="none" stroke="#2e1a12" stroke-width="8" stroke-linecap="round"/>
+      <ellipse cx="100" cy="116" rx="28" ry="32" fill="#2e1a12"/>
+      <path d="M78 106 L56 84 M122 106 L144 84" stroke="#2e1a12" stroke-width="10" stroke-linecap="round"/>
+      <line x1="20" y1="82" x2="180" y2="82" stroke="#8a5a2b" stroke-width="5" stroke-linecap="round"/>
+      <rect x="18" y="60" width="12" height="44" rx="4" fill="#ff6f7d" stroke="#2e1a12" stroke-width="2.5"/>
+      <rect x="170" y="60" width="12" height="44" rx="4" fill="#ff6f7d" stroke="#2e1a12" stroke-width="2.5"/>
+      <polygon points="76,44 78,14 98,34" fill="#2e1a12"/><polygon points="124,44 122,14 102,34" fill="#2e1a12"/>
+      <circle cx="100" cy="56" r="27" fill="#2e1a12"/>
+      <circle cx="89" cy="54" r="7.5" fill="#fff7f0"/><circle cx="111" cy="54" r="7.5" fill="#fff7f0"/>
+      <circle cx="89" cy="55" r="4" fill="#8a5a2b"/><circle cx="111" cy="55" r="4" fill="#8a5a2b"/>
+      <polygon points="96,65 104,65 100,70" fill="#ff6f7d"/>
+    </g>
+  </svg></div>
+  <p class="reps"><span id="reps">0</span> / 10</p>
+  <button type="button" class="big" id="squat">Sentadilla</button>
+  <p class="say" id="say1" aria-live="polite">Toca el botón. Una repetición por toque.</p>
+  <button type="button" class="go" hidden>Siguiente</button>
+</section>
+
+<style>
+.meter{height:18px;border:2.5px solid var(--espresso);border-radius:10px;overflow:hidden;background:var(--leche)}
+.meter b{display:block;height:100%;width:0;background:var(--guava-deep)}
+#hold{touch-action:none}
+</style>
+<section class="card" data-name="Gym" id="s2" hidden>
+  <h2>Jack está atrapado debajo de la barra</h2>
+  <p>Mantén presionado el botón para ayudarlo a subirla. No lo sueltes.</p>
+  <div class="stage"><svg viewBox="0 0 220 200" aria-hidden="true">
+    <line x1="20" y1="192" x2="200" y2="192" stroke="#2e1a12" stroke-width="3" stroke-linecap="round"/>
+    <rect x="56" y="160" width="8" height="32" fill="#8a5a2b"/><rect x="146" y="160" width="8" height="32" fill="#8a5a2b"/>
+    <rect x="40" y="150" width="132" height="11" rx="5" fill="#8a5a2b" stroke="#2e1a12" stroke-width="2.5"/>
+    <path d="M150 140 L180 150 L180 188" fill="none" stroke="#2e1a12" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="62" y="128" width="94" height="23" rx="11" fill="#ff6f7d" stroke="#2e1a12" stroke-width="2.5"/>
+    <circle cx="50" cy="136" r="15" fill="#fff7f0" stroke="#2e1a12" stroke-width="2.5"/>
+    <circle cx="46" cy="132" r="2" fill="#2e1a12"/><path id="mouth" d="M43 141 h7" stroke="#2e1a12" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+    <line id="arm" x1="88" y1="132" x2="88" y2="106" stroke="#2e1a12" stroke-width="9" stroke-linecap="round"/>
+    <g id="bar"><circle cx="88" cy="104" r="25" fill="#2e1a12"/><circle cx="88" cy="104" r="15" fill="none" stroke="#fff7f0" stroke-width="2" opacity=".5"/><circle cx="88" cy="104" r="6" fill="#ffc94a"/></g>
+  </svg></div>
+  <div class="meter" aria-hidden="true"><b id="fill"></b></div>
+  <button type="button" class="big" id="hold">Mantén presionado</button>
+  <p class="say" id="say2" aria-live="polite">Jack: «Laura... un poquito de ayuda...»</p>
+  <button type="button" class="go" hidden>Siguiente</button>
+</section>
+
+<style>
+.eyes svg{width:min(320px,82vw)}
+.pick{display:flex;flex-direction:column;gap:6px}
+.pick label{font-weight:800}
+input[type=range]{width:100%;accent-color:var(--guava-deep);height:36px}
+</style>
+<section class="card" data-name="Ojos" id="s3" hidden>
+  <h2>Busca el color de ojos más lindo del mundo</h2>
+  <div class="stage eyes"><svg viewBox="0 0 260 110" aria-hidden="true">
+    <g id="eyeL">
+      <path d="M12 55 Q65 6 118 55 Q65 104 12 55Z" fill="#fff" stroke="#2e1a12" stroke-width="3.5" stroke-linejoin="round"/>
+      <circle class="ir" cx="65" cy="55" r="21" fill="#4a90d9"/><circle cx="65" cy="55" r="9" fill="#1c0f0a"/><circle cx="72" cy="47" r="4.5" fill="#fff"/>
+      <path d="M28 36 l-8 -10 M48 24 l-4 -12 M70 20 l2 -12 M92 26 l8 -10" stroke="#2e1a12" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+    <use href="#eyeL" x="130"/>
+  </svg></div>
+  <div class="pick">
+    <label for="color">Color: <span id="cname">Azul</span></label>
+    <input type="range" id="color" min="0" max="5" step="1" value="0">
+  </div>
+  <p class="say" id="say3" aria-live="polite">Mueve la barra hasta encontrarlo.</p>
+  <button type="button" class="go" hidden>Siguiente</button>
+</section>
+
+<style>
+.opts{display:flex;flex-direction:column;gap:12px}
+.opts button{text-align:left;width:100%}
+.ok{background:var(--panela)}
+.no{animation:shake .35s}
+.opts .no{opacity:.55}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.blank{display:inline-block;min-width:4.5em;border-bottom:3px solid var(--espresso);color:var(--guava-deep);text-align:center}
+.hint{font-size:15px;font-weight:700;opacity:.75}
+</style>
+<section class="card" data-name="English" id="s4" hidden>
+  <p class="hint">English practice · Completa la frase</p>
+  <h2 lang="en">Jack thinks Laura is <span class="blank" id="blank">&nbsp;</span></h2>
+  <div class="opts" id="opts4" lang="en">
+    <button type="button" data-l="0">pretty</button>
+    <button type="button" data-l="1">very pretty</button>
+    <button type="button" data-l="2">the prettiest</button>
+  </div>
+  <p class="say" id="say4" lang="en" aria-live="polite"></p>
+  <button type="button" class="go" hidden>Siguiente</button>
+</section>
+
+<style>
+.line{min-height:62px;border:2.5px dashed var(--espresso);border-radius:16px;padding:10px 12px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font:800 22px/1.2 var(--display)}
+.tiles{display:flex;flex-wrap:wrap;gap:10px}
+.tiles button{padding:12px 14px}
+.tiles button.used{visibility:hidden}
+</style>
+<section class="card" data-name="English" id="s5" hidden>
+  <p class="hint">English practice · Traduce al inglés</p>
+  <h2>«¿Quieres tomar un café conmigo?»</h2>
+  <p>Toca las palabras en orden.</p>
+  <div class="line" id="line" lang="en" aria-live="polite"></div>
+  <div class="tiles" id="tiles" lang="en"></div>
+  <p class="say" id="say5" lang="en" aria-live="polite"></p>
+  <button type="button" class="go" hidden>Responder la pregunta</button>
+</section>
+
+<style>
+.final{background:var(--panela)}
+.final h2{font-size:clamp(32px,9vw,42px)}
+.arena{position:relative;height:170px}
+.arena button{position:absolute;top:10px;transition:left .18s,top .18s,transform .12s,box-shadow .12s}
+#yes{left:0;background:var(--guava-deep);color:#fff;font-size:20px;padding:16px 24px}
+#no{left:170px}
+.done{font-weight:800;font-size:20px}
+</style>
+<section class="card final" data-name="La pregunta" id="s6" hidden>
+  <p style="font-weight:800">Rutina completa. Estos son los récords de hoy.</p>
+  <style>
+  .prs{background:var(--espresso);color:var(--leche);border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:4px}
+  .prs h3{margin:0 0 6px;font:800 15px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--panela)}
+  .prs div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:9px 0;border-top:1.5px dashed rgba(255,247,240,.3);font-weight:700}
+  .prs b{font:800 24px/1 var(--display);color:var(--guava-deep);flex:none}
+  </style>
+  <div class="prs">
+    <h3>Récords mundiales</h3>
+    <div><span>La más hermosa del mundo</span><b>Laura</b></div>
+    <div><span>La más juiciosa del mundo</span><b>Laura</b></div>
+    <div><span>Los ojos más bonitos del mundo</span><b>Laura</b></div>
+  </div>
+  <h2 lang="en">Laura, do you want to get coffee with me?</h2>
+  <div class="arena" id="arena" lang="en">
+    <button type="button" id="yes">Yes, I do</button>
+    <button type="button" id="no">No</button>
+  </div>
+  <p class="done" id="done" hidden aria-live="polite">Perfect answer. Ahora escríbele a Jack y dile: «Yes, I do».</p>
+  <p style="font-weight:700;font-size:16px;border-top:2px dashed var(--espresso);padding-top:12px">P.D. Quería dejar esta página mucho mejor, pero eres tan curiosa que tenías que verla ya.</p>
+</section>
+
+<style>
+footer{text-align:center;font-weight:700;font-size:15px;opacity:.75}
+#hearts{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+</style>
+<footer>Hecho con cariño por Jack.</footer>
+</main>
+<canvas id="hearts" aria-hidden="true"></canvas>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var calm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* One card at a time */
+  var cards=[].slice.call(document.querySelectorAll('section.card')), cur=0, dots=$('steps').querySelectorAll('i');
+  function unlock(i){ cards[i].querySelector('.go').hidden=false; }
+  function go(i){
+    cards[cur].hidden=true; cur=i; cards[cur].hidden=false;
+    for(var d=0;d<dots.length;d++) dots[d].classList.toggle('on',d<=Math.min(i,4));
+    $('stepname').textContent=(i<5?(i+1)+' de 5 · ':'')+cards[i].dataset.name;
+    if(i===5) placeNo();
+    $('steps').scrollIntoView({behavior:calm?'auto':'smooth',block:'start'});
+  }
+  cards.forEach(function(c,i){ var b=c.querySelector('.go'); if(b) b.addEventListener('click',function(){go(i+1)}); });
+
+  /* 1. Squats */
+  var reps=0, sq=$('sq'), t1;
+  var lines={1:'Uno. Fácil.',3:'Tres. Todo bien.',5:'Cinco. Ya le arden las patas.',7:'Siete. Está sudando.',9:'Nueve. Una más, una más...'};
+  $('squat').addEventListener('click',function(){
+    if(reps>=10) return;
+    clearTimeout(t1); sq.classList.add('down');
+    t1=setTimeout(function(){sq.classList.remove('down')},170);
+    reps++; $('reps').textContent=reps;
+    if(lines[reps]) $('say1').textContent=lines[reps];
+    if(reps===10){
+      $('say1').textContent='Diez. «No sé cómo haces esto todos los días. Tú ganas.»';
+      $('squat').disabled=true; $('squat').style.opacity=.5; unlock(0);
+    }
+  });
+
+  /* 2. Spot Jack: hold to lift, let go and the bar drops */
+  var p=0, holding=false, won=false, last=0, dropped=false, hold=$('hold');
+  function drawBar(){
+    var y=104-48*p;
+    $('bar').setAttribute('transform','translate(0 '+(y-104).toFixed(1)+')');
+    $('arm').setAttribute('y2',(y+2).toFixed(1));
+    $('fill').style.width=(p*100).toFixed(0)+'%';
+    $('mouth').setAttribute('d',won?'M43 139 q4 5 8 0':(holding?'M43 141 h7':'M43 142 q4 -4 8 0'));
+  }
+  function tick(t){
+    var dt=Math.min(60,t-last); last=t;
+    if(!won){
+      p+=holding?dt/2600:-dt/600; p=Math.max(0,Math.min(1,p));
+      if(p>=1){ won=true; holding=false; $('say2').textContent='Jack: «Sin ti no puedo. Gracias, coach.»'; hold.disabled=true; hold.style.opacity=.5; unlock(1); }
+    }
+    drawBar();
+    if(!won&&(holding||p>0)) requestAnimationFrame(tick);
+  }
+  function start(e){
+    if(won||holding) return; if(e&&e.preventDefault) e.preventDefault();
+    holding=true; last=performance.now(); $('say2').textContent='Jack: «Eso, eso, no me sueltes...»'; requestAnimationFrame(tick);
+  }
+  function stop(){
+    if(!holding||won) return; holding=false;
+    $('say2').textContent=p>.6?'Jack: «¡Laura! ¡Ya casi! Otra vez.»':'Jack: «¡No me sueltes! Otra vez.»';
+  }
+  hold.addEventListener('pointerdown',start);
+  ['pointerup','pointerleave','pointercancel','blur'].forEach(function(ev){hold.addEventListener(ev,stop)});
+  hold.addEventListener('keydown',function(e){ if((e.key===' '||e.key==='Enter')&&!e.repeat) start(e); else if(e.key===' '||e.key==='Enter') e.preventDefault(); });
+  hold.addEventListener('keyup',function(e){ if(e.key===' '||e.key==='Enter') stop(); });
+  hold.addEventListener('contextmenu',function(e){e.preventDefault()});
+
+  /* 3. Eye color */
+  var cols=[['Azul','#4a90d9','Bonito, pero no es ese.'],['Verde','#4fa36b','Mmm, no. Sigue buscando.'],['Gris','#8f9aa3','Tampoco.'],['Negro','#1c0f0a','Cerca, pero no.'],['Miel','#c98a2b','Casi. Muy cerca.'],['Café','#8a5a2b','Ahí. Perfecto. Exactamente como los tuyos.']];
+  var ir=document.querySelector('#eyeL .ir');
+  $('color').addEventListener('input',function(){
+    var c=cols[+this.value]; ir.setAttribute('fill',c[1]); $('cname').textContent=c[0]; $('say3').textContent=c[2];
+    if(+this.value===5) unlock(2);
+  });
+
+  /* 4. Fill in the blank */
+  var fb4=['Correct, but too small. Try a bigger one.','Closer. One more level.','Perfect. The superlative, like you.'];
+  [].forEach.call($('opts4').children,function(b){
+    b.addEventListener('click',function(){
+      var l=+b.dataset.l; $('blank').textContent=b.textContent; $('say4').textContent=fb4[l];
+      if(l===2){ b.classList.add('ok'); [].forEach.call($('opts4').children,function(x){x.disabled=true}); unlock(3); }
+      else { b.classList.add('no'); b.disabled=true; }
+    });
+  });
+
+  /* 5. Build the sentence */
+  var words=['Do','you','want','to','get','coffee','with','me?'], order=[5,1,7,0,6,3,2,4], at=0;
+  order.forEach(function(w){
+    var b=document.createElement('button'); b.type='button'; b.textContent=words[w];
+    b.addEventListener('click',function(){
+      if(w!==at){ b.classList.remove('no'); void b.offsetWidth; b.classList.add('no'); $('say5').textContent=at===0?'Start with the question word.':'Not yet. Try another word.'; return; }
+      b.classList.add('used'); b.disabled=true; at++;
+      var s=document.createElement('span'); s.textContent=words[w]; $('line').appendChild(s);
+      $('say5').textContent=at===words.length?'Perfect. Now read it out loud.':'Good.';
+      if(at===words.length){ $('tiles').hidden=true; unlock(4); }
+    });
+    $('tiles').appendChild(b);
+  });
+
+  /* 6. The question: "No" runs away, then gives up */
+  var no=$('no'), yes=$('yes'), arena=$('arena'), dodges=0;
+  var labels=['No','Are you sure?','Think again','Wrong answer','OK, yes'];
+  function placeNo(){ no.style.left=Math.max(0,Math.min(170,arena.clientWidth-no.offsetWidth))+'px'; }
+  function dodge(e){
+    if(dodges>=labels.length-1) return;
+    if(e) e.preventDefault();
+    dodges++; no.textContent=labels[dodges];
+    var W=arena.clientWidth-no.offsetWidth, H=arena.clientHeight-no.offsetHeight-6, x=0, y=0;
+    var yw=yes.offsetWidth+14, yh=yes.offsetHeight+24;
+    for(var i=0;i<30;i++){ x=Math.random()*Math.max(0,W); y=Math.random()*Math.max(0,H); if(x>yw||y>yh) break; }
+    no.style.left=x+'px'; no.style.top=y+'px';
+    if(dodges===labels.length-1){ no.style.background='var(--guava-deep)'; no.style.color='#fff'; }
+  }
+  no.addEventListener('pointerenter',dodge);
+  no.addEventListener('pointerdown',dodge);
+  no.addEventListener('click',function(e){ if(dodges>=labels.length-1) accept(); else dodge(e); });
+  yes.addEventListener('click',accept);
+  function accept(){ arena.hidden=true; $('done').hidden=false; if(!calm) party(); }
+
+  /* Hearts */
+  function party(){
+    var c=$('hearts'), x=c.getContext('2d'), d=window.devicePixelRatio||1;
+    c.width=innerWidth*d; c.height=innerHeight*d; x.scale(d,d);
+    var cs=['#ff6f7d','#ffc94a','#8a5a2b','#fff7f0'], P=[];
+    for(var i=0;i<70;i++) P.push({x:Math.random()*innerWidth,y:innerHeight+Math.random()*innerHeight*.6,s:10+Math.random()*18,v:2+Math.random()*3.5,w:Math.random()*6,c:cs[i%4]});
+    var t0=performance.now();
+    (function frame(t){
+      x.clearRect(0,0,innerWidth,innerHeight);
+      P.forEach(function(h){
+        h.y-=h.v; var px=h.x+Math.sin((h.y+h.w*40)/40)*14, s=h.s;
+        x.fillStyle=h.c; x.beginPath();
+        x.moveTo(px,h.y+s*.3);
+        x.bezierCurveTo(px-s*.6,h.y-s*.4,px-s*1.1,h.y+s*.35,px,h.y+s);
+        x.bezierCurveTo(px+s*1.1,h.y+s*.35,px+s*.6,h.y-s*.4,px,h.y+s*.3);
+        x.fill();
+      });
+      if(t-t0<7000) requestAnimationFrame(frame); else x.clearRect(0,0,innerWidth,innerHeight);
+    })(t0);
+  }
+})();
+</script>
+</body>
+</html>
